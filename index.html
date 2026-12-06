@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infinity Bottle — Whisky &amp; rhum, ta collection</title>
+<meta name="description" content="Infinity Bottle : collectionne tes whiskies et tes rhums, note tes dégustations et crée ton propre blend infini.">
+<link rel="icon" href="assets/logo.png">
+<style>
+  @font-face { font-family: "Cinzel"; src: url("assets/Cinzel.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+  :root { --bg: #0c1e2d; --surface: #152c3e; --border: #2f4d63; --text: #f5ead9; --muted: #a89a83; --amber: #c9a24a; --amber-dark: #a17f36; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 30% 20%, #1c3550 0%, var(--bg) 60%, #08141f 100%);
+    color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 48px 20px;
+  }
+  main {
+    max-width: 640px; width: 100%; text-align: center; padding: 48px 32px;
+    border: 1px solid rgba(201, 162, 74, .45); border-radius: 16px; background: rgba(12, 30, 45, .6);
+  }
+  .logo { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; box-shadow: 0 12px 40px #000a, 0 0 40px rgba(201,162,74,.25); }
+  .eyebrow { margin-top: 28px; color: var(--amber); font-size: 13px; font-weight: 700; letter-spacing: .28em; }
+  h1 {
+    font-family: "Cinzel", Georgia, serif; font-weight: 700; font-size: clamp(38px, 8vw, 58px); line-height: 1.05; margin-top: 10px;
+    background: linear-gradient(180deg, #f3dc9a, #d4ae55 50%, #a97f2c); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .rule { width: 64px; height: 2px; background: var(--amber); margin: 22px auto; }
+  .tagline { font-size: 19px; color: #e8e1d2; }
+  ul { list-style: none; padding: 0; margin: 28px auto 0; max-width: 440px; text-align: left; }
+  li { padding: 10px 0 10px 30px; border-top: 1px solid var(--border); position: relative; color: var(--text); }
+  li::before { content: "∞"; position: absolute; left: 0; color: var(--amber); font-weight: 700; }
+  .cta {
+    display: inline-block; margin-top: 34px; padding: 14px 28px; border-radius: 10px; text-decoration: none;
+    background: linear-gradient(135deg, var(--amber), var(--amber-dark)); color: #1a1206; font-weight: 700;
+  }
+  .cta:hover { filter: brightness(1.08); }
+  footer { margin-top: 28px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="assets/logo.png" alt="Logo Infinity Bottle">
+  <p class="eyebrow">WHISKY · RHUM · COLLECTION</p>
+  <h1>Infinity Bottle</h1>
+  <div class="rule"></div>
+  <p class="tagline">Ta cave dans ta poche : collectionne, déguste et crée ton propre blend infini.</p>
+  <ul>
+    <li>Garde la liste de tes bouteilles de whisky et de rhum, avec tes notes et tes photos.</li>
+    <li>Note tes dégustations : nez, bouche, finale.</li>
+    <li>Verse un peu de chaque bouteille dans ton Infinity Bottle et suis ton blend au fil du temps.</li>
+    <li>Garde une liste de souhaits et suis la collection de tes amis.</li>
+  </ul>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.thpmarc.infinitybottle">Disponible sur Google Play</a>
+</main>
+<footer>Infinity Bottle · Application Android</footer>
+</body>
+</html>
